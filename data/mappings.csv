@@ -1,0 +1,72 @@
+old_code,old_section,new_code,new_section,subject
+IPC,34,BNS,3(5),Acts done by several persons in furtherance of common intention
+IPC,120B,BNS,61(2),Punishment of criminal conspiracy
+IPC,124A,BNS,152,"Sedition, now acts endangering sovereignty, unity and integrity of India"
+IPC,141,BNS,189(1),Unlawful assembly
+IPC,143,BNS,189(2),Punishment for being a member of an unlawful assembly
+IPC,147,BNS,191(2),Punishment for rioting
+IPC,148,BNS,191(3),Rioting armed with a deadly weapon
+IPC,149,BNS,190,Every member of unlawful assembly guilty of offence committed in prosecution of common object
+IPC,153A,BNS,196,Promoting enmity between different groups
+IPC,295A,BNS,299,Deliberate and malicious acts intended to outrage religious feelings
+IPC,298,BNS,302,Uttering words with deliberate intent to wound religious feelings
+IPC,299,BNS,100,Culpable homicide
+IPC,300,BNS,101,Murder
+IPC,302,BNS,103(1),Punishment for murder
+IPC,304,BNS,105,Punishment for culpable homicide not amounting to murder
+IPC,304A,BNS,106(1),Causing death by negligence
+IPC,304B,BNS,80,Dowry death
+IPC,306,BNS,108,Abetment of suicide
+IPC,307,BNS,109,Attempt to murder
+IPC,309,BNS,OMITTED,Attempt to commit suicide (not carried over as a general offence)
+IPC,323,BNS,115(2),Punishment for voluntarily causing hurt
+IPC,324,BNS,118(1),Voluntarily causing hurt by dangerous weapons or means
+IPC,325,BNS,117(2),Punishment for voluntarily causing grievous hurt
+IPC,326,BNS,118(2),Voluntarily causing grievous hurt by dangerous weapons or means
+IPC,354,BNS,74,Assault or criminal force to woman with intent to outrage her modesty
+IPC,354A,BNS,75,Sexual harassment
+IPC,354D,BNS,78,Stalking
+IPC,363,BNS,137(2),Punishment for kidnapping
+IPC,376,BNS,64,Punishment for rape
+IPC,377,BNS,OMITTED,Unnatural offences (omitted from BNS)
+IPC,379,BNS,303(2),Punishment for theft
+IPC,380,BNS,305,Theft in a dwelling house
+IPC,384,BNS,308(2),Punishment for extortion
+IPC,392,BNS,309(4),Punishment for robbery
+IPC,395,BNS,310(2),Punishment for dacoity
+IPC,406,BNS,316(2),Punishment for criminal breach of trust
+IPC,411,BNS,317(2),Dishonestly receiving stolen property
+IPC,415,BNS,318(1),Cheating
+IPC,420,BNS,318(4),Cheating and dishonestly inducing delivery of property
+IPC,468,BNS,336(3),Forgery for purpose of cheating
+IPC,471,BNS,340(2),Using as genuine a forged document or electronic record
+IPC,497,BNS,OMITTED,Adultery (omitted from BNS)
+IPC,498A,BNS,85,Cruelty by husband or relative of husband
+IPC,499,BNS,356(1),Defamation
+IPC,500,BNS,356(2),Punishment for defamation
+IPC,506,BNS,351(2),Punishment for criminal intimidation
+IPC,509,BNS,79,"Word, gesture or act intended to insult modesty of a woman"
+IPC,511,BNS,62,Punishment for attempting to commit offences
+NEW,-,BNS,69,Sexual intercourse by employing deceitful means such as a false promise to marry
+NEW,-,BNS,103(2),Murder by a group of five or more persons on grounds of race caste community or similar grounds (mob lynching)
+NEW,-,BNS,111,Organised crime
+NEW,-,BNS,112,Petty organised crime
+NEW,-,BNS,113,Terrorist act
+NEW,-,BNS,304,Snatching
+CrPC,41,BNSS,35,When police may arrest without warrant
+CrPC,125,BNSS,144,Order for maintenance of wives children and parents
+CrPC,144,BNSS,163,Power to issue order in urgent cases of nuisance or apprehended danger
+CrPC,154,BNSS,173,Information in cognizable cases (FIR)
+CrPC,156(3),BNSS,175(3),Magistrate may order investigation
+CrPC,161,BNSS,180,Examination of witnesses by police
+CrPC,164,BNSS,183,Recording of confessions and statements
+CrPC,167,BNSS,187,Procedure when investigation cannot be completed in twenty-four hours (remand)
+CrPC,173,BNSS,193,Report of police officer on completion of investigation (charge-sheet)
+CrPC,227,BNSS,250,Discharge
+CrPC,437,BNSS,480,When bail may be taken in case of non-bailable offence
+CrPC,438,BNSS,482,Direction for grant of bail to person apprehending arrest (anticipatory bail)
+CrPC,439,BNSS,483,Special powers of High Court or Court of Session regarding bail
+CrPC,482,BNSS,528,Saving of inherent powers of High Court
+IEA,32,BSA,26,Statements by persons who cannot be called as witnesses (dying declaration)
+IEA,45,BSA,39,Opinions of experts
+IEA,65B,BSA,63,Admissibility of electronic records

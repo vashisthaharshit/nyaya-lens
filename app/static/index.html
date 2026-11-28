@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyaya Lens: India's new criminal laws, without stale citations</title>
+<style>
+:root{
+  --bg:#f6f3ec; --paper:#fffdf8; --ink:#1d1b16; --mut:#6b665c; --line:#e3ddd0;
+  --accent:#8a2c1b; --accent-soft:#f3e3dc; --base:#257de0; --aligned:#00a888;
+  --ok:#1f7a3a; --ok-bg:#e3f2e6; --warn:#9a5b00; --warn-bg:#fbefd6; --bad:#b3261e; --bad-bg:#fbe3e1;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#141310; --paper:#1d1c18; --ink:#efeadf; --mut:#a39d90; --line:#34312a;
+  --accent:#e08a6f; --accent-soft:#3a2620; --base:#338ced; --aligned:#00a888;
+  --ok:#7fd39a; --ok-bg:#1f3325; --warn:#f0b75a; --warn-bg:#3a2e17; --bad:#f28b82; --bad-bg:#3d1f1d;}}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--sans)}
+.wrap{max-width:1120px;margin:auto;padding:28px 22px 60px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:14px}
+h1{font:600 40px/1 var(--serif);margin:0;letter-spacing:-.5px} h1 span{color:var(--accent)}
+.tag{color:var(--mut);margin:6px 0 0;font-size:15px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;font-size:12px}
+.chip{border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:4px 10px;color:var(--mut)}
+.chip b{color:var(--ink);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat .n{font:600 30px/1.1 var(--serif)} .stat .l{color:var(--mut);font-size:12.5px}
+.grid{display:grid;grid-template-columns:1fr 300px;gap:22px;margin-top:8px}
+.ask{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px}
+textarea{width:100%;min-height:74px;border:0;resize:vertical;background:transparent;color:var(--ink);font:17px/1.5 var(--serif);outline:none}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:10px}
+button{background:var(--ink);color:var(--paper);border:0;border-radius:10px;padding:10px 18px;font:600 14px var(--sans);cursor:pointer}
+button:disabled{opacity:.5;cursor:wait}
+label.tog{font-size:13px;color:var(--mut);display:flex;gap:6px;align-items:center}
+.ex{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
+.ex button{background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:500;font-size:13px;padding:6px 11px;border-radius:99px}
+.ex button:hover{border-color:var(--accent);color:var(--accent)}
+.duel{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;min-height:170px;position:relative}
+.card h3{margin:0 0 2px;font:600 13px var(--sans);text-transform:uppercase;letter-spacing:.8px;display:flex;align-items:center;gap:8px}
+.dot{width:9px;height:9px;border-radius:50%} .card .mid{color:var(--mut);font-size:12px;margin-bottom:10px;word-break:break-all}
+.ans{font:16px/1.6 var(--serif);white-space:pre-wrap}
+.cites{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.c{font-size:12.5px;border-radius:7px;padding:3px 8px;display:inline-flex;gap:5px;align-items:center;cursor:pointer;border:1px solid transparent}
+.c.verified{background:var(--ok-bg);color:var(--ok)} .c.stale{background:var(--warn-bg);color:var(--warn)}
+.c.unknown{background:var(--bad-bg);color:var(--bad)} .c.unchecked,.c.context{background:var(--line);color:var(--mut)}
+.meta{display:flex;gap:14px;color:var(--mut);font-size:12px;margin-top:12px;flex-wrap:wrap;align-items:center}
+.meter{width:90px;height:6px;border-radius:9px;background:var(--line);overflow:hidden;display:inline-block;vertical-align:middle}
+.meter i{display:block;height:100%;background:var(--aligned)}
+.ctx{font-size:12px;color:var(--mut);margin-top:8px}
+.verdict{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--accent-soft);font-size:14px;display:none}
+.side .box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.side h4{font:600 18px var(--serif);margin:0 0 8px}
+.conv{display:flex;gap:6px} .conv select,.conv input{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:8px;font:14px var(--sans)}
+.conv input{flex:1;min-width:0}
+.cres{margin-top:10px;font-size:14px} .cres .big{font:600 24px var(--serif);color:var(--accent)}
+.legend div{font-size:12.5px;margin:5px 0}
+.drawer{position:fixed;inset:auto 18px 18px auto;width:min(460px,92vw);max-height:60vh;overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 12px 40px rgba(0,0,0,.18);display:none;font:15px/1.6 var(--serif)}
+.drawer .x{float:right;background:none;color:var(--mut);padding:0 4px;font-size:18px}
+.skel{height:12px;border-radius:6px;background:linear-gradient(90deg,var(--line),var(--bg),var(--line));background-size:200%;animation:sh 1.2s infinite;margin:8px 0}
+@keyframes sh{to{background-position:-200% 0}}
+footer{margin-top:40px;color:var(--mut);font-size:12.5px;border-top:1px solid var(--line);padding-top:12px}
+a{color:var(--accent)}
+@media (max-width:860px){.grid,.duel{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Nyaya <span>Lens</span></h1>
+      <p class="tag">India's criminal laws changed on 1 July 2024. Most AI models never noticed.</p>
+    </div>
+    <div class="chips" id="chips"></div>
+  </header>
+
+  <section class="stats" id="stats"></section>
+
+  <div class="grid">
+    <main>
+      <div class="ask">
+        <textarea id="q" placeholder="Ask about the BNS, BNSS or BSA, e.g. 'Someone snatched my phone on the street. Which section applies?'"></textarea>
+        <div class="row">
+          <label class="tog"><input type="checkbox" id="grounded" checked> Ground the aligned model in the bare acts (hybrid RAG)</label>
+          <button id="go">Compare answers</button>
+        </div>
+      </div>
+      <div class="ex" id="ex"></div>
+      <div class="duel">
+        <div class="card" id="c-base"><h3><span class="dot" style="background:var(--base)"></span>Base model</h3><div class="mid" id="m-base"></div><div class="body"></div></div>
+        <div class="card" id="c-aligned"><h3><span class="dot" style="background:var(--aligned)"></span>Nugen domain-aligned</h3><div class="mid" id="m-aligned"></div><div class="body"></div></div>
+      </div>
+      <div class="verdict" id="verdict"></div>
+    </main>
+
+    <aside class="side">
+      <div class="box">
+        <h4>Old → new section</h4>
+        <div class="conv">
+          <select id="code"><option>IPC</option><option>CrPC</option><option value="IEA">Evidence Act</option><option>BNS</option><option>BNSS</option><option>BSA</option></select>
+          <input id="sec" placeholder="302" value="420">
+        </div>
+        <div class="cres" id="cres"></div>
+      </div>
+      <div class="box legend">
+        <h4>Citation check</h4>
+        <div><span class="c verified">✓ in act</span> section exists in the official act (click to check it fits)</div>
+        <div><span class="c stale">⚠ old code</span> cites repealed IPC/CrPC/IEA numbering</div>
+        <div><span class="c unknown">✕ not in act</span> section number doesn't exist</div>
+        <div><span class="c context">↺ old ref</span> old number given with its new equivalent</div>
+        <p style="font-size:12.5px;color:var(--mut);margin:10px 0 0">Every citation in every answer is checked against the parsed bare acts. Click a chip to read the section.</p>
+      </div>
+      <div class="box"><h4>Evaluation</h4><p style="font-size:13.5px;margin:0">Full head-to-head results on the hand-verified benchmark: <a href="/report" target="_blank">open report →</a></p></div>
+    </aside>
+  </div>
+  <footer>Built on the Nugen API: domain alignment, embeddings, reranking and inference all come from one aligned model id. Educational tool, not legal advice.</footer>
+</div>
+<div class="drawer" id="drawer"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => (s ?? "").toString().replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const EXAMPLES = [
+  "What is the BNS section for murder? Is it still 302?",
+  "Someone snatched a gold chain on the street and rode away. Which section applies?",
+  "IPC 420 has been replaced. Which BNS section applies now?",
+  "What happened to IPC 377 under the BNS?",
+  "Under which BNSS section do I apply for anticipatory bail?",
+  "Which BSA section governs WhatsApp chats as electronic evidence?",
+];
+const pct = x => x == null ? "–" : Math.round(x * 100) + "%";
+
+async function init(){
+  EXAMPLES.forEach(e => { const b = document.createElement("button"); b.textContent = e; b.onclick = () => { $("#q").value = e; run(); }; $("#ex").append(b); });
+  const info = await (await fetch("/api/info")).json();
+  $("#chips").innerHTML = `<span class="chip">base <b>${esc(info.models.base)}</b></span>` +
+    `<span class="chip">aligned <b>${esc(info.models.aligned || "not deployed yet")}</b></span>` +
+    `<span class="chip"><b>${info.sections}</b> sections indexed</span>` + (info.mock ? `<span class="chip"><b>demo mode</b> (mock API)</span>` : "");
+  $("#m-base").textContent = info.models.base; $("#m-aligned").textContent = info.models.aligned || "–";
+  const S = info.summary || {};
+  const b = S.base, a = S.aligned_rag || S.aligned;
+  const cards = b && a ? [
+    [pct(b.accuracy), "base model accuracy"], [pct(a.accuracy), (S.aligned_rag ? "aligned + RAG" : "aligned") + " accuracy"],
+    [pct(b.stale_rate), "base answers citing repealed IPC numbers"], [a.confidence?.auroc ?? "–", "confidence AUROC (aligned)"],
+  ] : [["358", "BNS sections"], ["531", "BNSS sections"], ["170", "BSA sections"], ["1 Jul 2024", "in force since"]];
+  $("#stats").innerHTML = cards.map(([n, l]) => `<div class="stat"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
+  convert();
+}
+
+function chip(c){
+  const icon = {verified:"✓", stale:"⚠", unknown:"✕", unchecked:"·", context:"↺"}[c.status] || "·";
+  const tip = c.status === "context" ? "old number, correctly mapped to the new one" : c.status === "stale" ? "repealed numbering" : c.status === "unknown" ? "not in the act" : (c.heading || "");
+  return `<span class="c ${c.status}" title="${esc(tip)}" data-label="${esc(c.label)}">${icon} ${esc(c.label)}${c.heading ? " · " + esc(c.heading.slice(0,28)) : ""}</span>`;
+}
+
+function render(side, r){
+  const el = $(`#c-${side} .body`);
+  if (!r) { el.innerHTML = `<p style="color:var(--mut)">No aligned model deployed yet. Run <code>scripts/nugen.py align</code>.</p>`; return; }
+  if (r.error) { el.innerHTML = `<p style="color:var(--bad)">${esc(r.error)}</p>`; return; }
+  const conf = r.confidence == null ? "" : `<span>confidence <span class="meter"><i style="width:${r.confidence}%"></i></span> ${Math.round(r.confidence)}</span>`;
+  el.innerHTML = `<div class="ans">${esc(r.answer)}</div>
+    <div class="cites">${r.citations.map(chip).join("") || '<span class="c unknown">✕ no section cited</span>'}</div>
+    <div class="meta"><span>${r.latency_s}s</span><span>${r.usage?.total_tokens ?? "–"} tokens</span>${conf}</div>
+    ${r.context?.length ? `<div class="ctx">grounded on: ${r.context.map(esc).join(", ")}</div>` : ""}`;
+}
+
+async function run(){
+  const q = $("#q").value.trim(); if (!q) return;
+  $("#go").disabled = true; $("#verdict").style.display = "none";
+  ["base","aligned"].forEach(s => $(`#c-${s} .body`).innerHTML = '<div class="skel"></div><div class="skel" style="width:80%"></div><div class="skel" style="width:60%"></div>');
+  try {
+    const r = await (await fetch("/api/ask", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({question:q, grounded:$("#grounded").checked})})).json();
+    render("base", r.base); render("aligned", r.aligned);
+    const bad = x => (x?.citations || []).filter(c => c.status === "stale" || c.status === "unknown").length;
+    const good = x => (x?.citations || []).filter(c => c.status === "verified").length;
+    if (r.base && r.aligned && !r.aligned.error) {
+      const msg = bad(r.base) && !bad(r.aligned) && good(r.aligned) ? `The base model cited ${bad(r.base)} repealed or non-existent section(s). The aligned model's citations all check out against the official act.`
+        : r.mapping?.length ? `Mapping table: ${r.mapping.join(" ")}` : "";
+      if (msg) { $("#verdict").textContent = msg; $("#verdict").style.display = "block"; }
+    }
+  } catch (e) { $("#c-base .body").textContent = "Request failed: " + e; }
+  $("#go").disabled = false;
+}
+
+async function convert(){
+  const r = await (await fetch(`/api/convert?code=${encodeURIComponent($("#code").value)}&section=${encodeURIComponent($("#sec").value)}`)).json();
+  $("#cres").innerHTML = r.results.length ? r.results.map(m => m.omitted
+      ? `<div class="big">Omitted</div><div>${esc(m.subject)}</div>`
+      : `<div class="big">${esc(m.new_code)} ${esc(m.new_section)}</div><div>${esc(m.subject)}</div>${m.old_code !== "NEW" ? `<div style="color:var(--mut);font-size:12.5px">was ${esc(m.old_code)} ${esc(m.old_section)}</div>` : '<div style="color:var(--mut);font-size:12.5px">new offence, no IPC equivalent</div>'}`).join("<hr style='border:0;border-top:1px solid var(--line)'>")
+    : `<span style="color:var(--mut)">Not in the curated table yet.</span>`;
+}
+
+document.addEventListener("click", async e => {
+  const c = e.target.closest(".c[data-label]"); if (!c) return;
+  const [act, sec] = c.dataset.label.split(" ");
+  if (!["BNS","BNSS","BSA"].includes(act)) return;
+  const r = await fetch(`/api/section?act=${act}&section=${encodeURIComponent(sec)}`);
+  const d = $("#drawer"); d.style.display = "block";
+  d.innerHTML = '<button class="x" onclick="this.parentNode.style.display=\'none\'">×</button>' +
+    (r.ok ? (s => `<b>${s.act} Section ${s.section}${s.heading ? " · " + esc(s.heading) : ""}</b><p>${esc(s.text)}</p>`)(await r.json()) : "Section text not indexed.");
+});
+$("#go").onclick = run;
+$("#q").addEventListener("keydown", e => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) run(); });
+$("#code").onchange = convert; $("#sec").oninput = convert;
+init();
+</script>
+</body>
+</html>

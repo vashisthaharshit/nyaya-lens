@@ -1,0 +1,112 @@
+<!DOCTYPE html><html lang=en><head><meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1"><title>Nyaya Lens: evaluation report</title>
+<style>
+:root{--bg:#fff;--fg:#191919;--mut:#666;--grid:#e6e6e6;--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--card:#f7f7f5}
+@media (prefers-color-scheme:dark){:root{--bg:#191919;--fg:#efefef;--mut:#9c9c9c;--grid:#333;--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--card:#222}}
+body{font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--fg);max-width:860px;margin:auto;padding:28px 20px}
+h1{font-size:26px;margin:0} h2{font-size:18px;margin-top:36px} .muted{color:var(--mut);font-size:13px}
+svg{width:100%;height:auto;overflow:visible} .grid{stroke:var(--grid)} .tick{fill:var(--mut);font-size:11px}
+.lbl{fill:var(--fg);font-size:13px} .val{fill:var(--fg);font-size:13px;font-weight:600}
+.bar{fill:var(--s1)} .bar.hi{fill:var(--s1)} .s1{fill:var(--s1)} .s2{fill:var(--s2)} .s3{fill:var(--s3)} .s4{fill:var(--s4)}
+rect[data-tip]:hover{opacity:.8} .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px} .sw.s1{background:var(--s1)}.sw.s2{background:var(--s2)}.sw.s3{background:var(--s3)}.sw.s4{background:var(--s4)}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{padding:7px 8px;border-bottom:1px solid var(--grid);text-align:left} .num{text-align:right;font-variant-numeric:tabular-nums}
+.card{background:var(--card);border-radius:10px;padding:16px 18px} details{margin:6px 0} summary{cursor:pointer}
+pre{background:var(--card);padding:12px;border-radius:8px;overflow:auto;font-size:12px}
+#tip{position:fixed;pointer-events:none;background:var(--fg);color:var(--bg);padding:4px 8px;border-radius:6px;font-size:12px;display:none}
+</style></head><body>
+<h1>Nyaya Lens: does domain alignment fix legal citations?</h1>
+<p class=muted>112 hand-verified questions on India's new criminal laws (BNS / BNSS / BSA). Scoring is deterministic: an answer is correct only if it cites the right new section number.</p>
+<h2>Overall accuracy</h2><div class=card><svg viewBox="0 0 640 176" role="img" aria-label="Accuracy by configuration"><line x1="130" y1="0" x2="130" y2="156" class="grid"/><text x="130" y="172" class="tick" text-anchor="middle">0%</text><line x1="242.5" y1="0" x2="242.5" y2="156" class="grid"/><text x="242.5" y="172" class="tick" text-anchor="middle">25%</text><line x1="355.0" y1="0" x2="355.0" y2="156" class="grid"/><text x="355.0" y="172" class="tick" text-anchor="middle">50%</text><line x1="467.5" y1="0" x2="467.5" y2="156" class="grid"/><text x="467.5" y="172" class="tick" text-anchor="middle">75%</text><line x1="580" y1="0" x2="580" y2="156" class="grid"/><text x="580" y="172" class="tick" text-anchor="middle">100%</text><text x="120" y="23" class="lbl" text-anchor="end">Base model</text><rect x="130" y="6" width="8.1" height="24" rx="4" class="bar" data-tip="Base model: 2% correct of 112"/><text x="146.1" y="23" class="val">2%</text><text x="120" y="61" class="lbl" text-anchor="end">Base + RAG</text><rect x="130" y="44" width="437.84999999999997" height="24" rx="4" class="bar" data-tip="Base + RAG: 97% correct of 112"/><text x="575.8499999999999" y="61" class="val">97%</text><text x="120" y="99" class="lbl" text-anchor="end">Nugen aligned</text><rect x="130" y="82" width="20.25" height="24" rx="4" class="bar hi" data-tip="Nugen aligned: 4% correct of 112"/><text x="158.25" y="99" class="val">4%</text><text x="120" y="137" class="lbl" text-anchor="end">Aligned + RAG</text><rect x="130" y="120" width="437.84999999999997" height="24" rx="4" class="bar hi" data-tip="Aligned + RAG: 97% correct of 112"/><text x="575.8499999999999" y="137" class="val">97%</text></svg></div>
+<h2>Where each setup fails</h2><div class=legend><span><i class="sw s1"></i>Base model</span><span><i class="sw s2"></i>Base + RAG</span><span><i class="sw s3"></i>Nugen aligned</span><span><i class="sw s4"></i>Aligned + RAG</span></div><div class=card><svg viewBox="0 0 640 492" role="img" aria-label="Accuracy by question type"><line x1="130" y1="0" x2="130" y2="472" class="grid"/><text x="130" y="488" class="tick" text-anchor="middle">0%</text><line x1="360.0" y1="0" x2="360.0" y2="472" class="grid"/><text x="360.0" y="488" class="tick" text-anchor="middle">50%</text><line x1="590" y1="0" x2="590" y2="472" class="grid"/><text x="590" y="488" class="tick" text-anchor="middle">100%</text><text x="120" y="43.0" class="lbl" text-anchor="end">Old→new mapping</text><rect x="130" y="4" width="2" height="12" rx="3" class="s1" data-tip="Old→new mapping · Base model: 0%"/><rect x="130" y="18" width="460.0" height="12" rx="3" class="s2" data-tip="Old→new mapping · Base + RAG: 100%"/><rect x="130" y="32" width="7.36" height="12" rx="3" class="s3" data-tip="Old→new mapping · Nugen aligned: 2%"/><rect x="130" y="46" width="460.0" height="12" rx="3" class="s4" data-tip="Old→new mapping · Aligned + RAG: 100%"/><text x="120" y="121.0" class="lbl" text-anchor="end">Section meaning</text><rect x="130" y="82" width="41.86" height="12" rx="3" class="s1" data-tip="Section meaning · Base model: 9%"/><rect x="130" y="96" width="397.44" height="12" rx="3" class="s2" data-tip="Section meaning · Base + RAG: 86%"/><rect x="130" y="110" width="20.7" height="12" rx="3" class="s3" data-tip="Section meaning · Nugen aligned: 4%"/><rect x="130" y="124" width="397.44" height="12" rx="3" class="s4" data-tip="Section meaning · Aligned + RAG: 86%"/><text x="120" y="199.0" class="lbl" text-anchor="end">Omitted offences</text><rect x="130" y="160" width="2" height="12" rx="3" class="s1" data-tip="Omitted offences · Base model: 0%"/><rect x="130" y="174" width="460.0" height="12" rx="3" class="s2" data-tip="Omitted offences · Base + RAG: 100%"/><rect x="130" y="188" width="306.82" height="12" rx="3" class="s3" data-tip="Omitted offences · Nugen aligned: 67%"/><rect x="130" y="202" width="460.0" height="12" rx="3" class="s4" data-tip="Omitted offences · Aligned + RAG: 100%"/><text x="120" y="277.0" class="lbl" text-anchor="end">New offences</text><rect x="130" y="238" width="2" height="12" rx="3" class="s1" data-tip="New offences · Base model: 0%"/><rect x="130" y="252" width="460.0" height="12" rx="3" class="s2" data-tip="New offences · Base + RAG: 100%"/><rect x="130" y="266" width="2" height="12" rx="3" class="s3" data-tip="New offences · Nugen aligned: 0%"/><rect x="130" y="280" width="460.0" height="12" rx="3" class="s4" data-tip="New offences · Aligned + RAG: 100%"/><text x="120" y="355.0" class="lbl" text-anchor="end">Fact scenarios</text><rect x="130" y="316" width="2" height="12" rx="3" class="s1" data-tip="Fact scenarios · Base model: 0%"/><rect x="130" y="330" width="460.0" height="12" rx="3" class="s2" data-tip="Fact scenarios · Base + RAG: 100%"/><rect x="130" y="344" width="30.82" height="12" rx="3" class="s3" data-tip="Fact scenarios · Nugen aligned: 7%"/><rect x="130" y="358" width="460.0" height="12" rx="3" class="s4" data-tip="Fact scenarios · Aligned + RAG: 100%"/><text x="120" y="433.0" class="lbl" text-anchor="end">IPC-number traps</text><rect x="130" y="394" width="2" height="12" rx="3" class="s1" data-tip="IPC-number traps · Base model: 0%"/><rect x="130" y="408" width="460.0" height="12" rx="3" class="s2" data-tip="IPC-number traps · Base + RAG: 100%"/><rect x="130" y="422" width="2" height="12" rx="3" class="s3" data-tip="IPC-number traps · Nugen aligned: 0%"/><rect x="130" y="436" width="460.0" height="12" rx="3" class="s4" data-tip="IPC-number traps · Aligned + RAG: 100%"/></svg></div>
+<h2>All metrics</h2><table><tr><th>Config</th><th class=num>Accuracy</th><th class=num>Stale IPC citations</th><th class=num>Non-existent sections</th><th class=num>p50 latency</th><th class=num>Avg tokens</th></tr><tr><td>Base model</td><td class=num>2%</td><td class=num>32%</td><td class=num>22%</td><td class=num>1.78s</td><td class=num>251</td></tr><tr><td>Base + RAG</td><td class=num>97%</td><td class=num>0%</td><td class=num>0%</td><td class=num>3.67s</td><td class=num>973</td></tr><tr><td>Nugen aligned</td><td class=num>4%</td><td class=num>44%</td><td class=num>26%</td><td class=num>3.06s</td><td class=num>260</td></tr><tr><td>Aligned + RAG</td><td class=num>97%</td><td class=num>0%</td><td class=num>1%</td><td class=num>4.66s</td><td class=num>982</td></tr></table>
+<p class=muted>Stale = answered with the old IPC/CrPC number instead of the new one. Non-existent = cited a section number that is not in the act.</p>
+<h2>Can the model tell when it's wrong?</h2><table><tr><th>Config</th><th>Top 100%</th><th>Top 80%</th><th>Top 60%</th><th>Top 40%</th><th>AUROC</th><th>Mean conf. right / wrong</th></tr><tr><td>Nugen aligned</td><td>4%</td><td>4%</td><td>4%</td><td>4%</td><td>0.465</td><td>70.3 / 71.4</td></tr><tr><td>Aligned + RAG</td><td>97%</td><td>99%</td><td>98%</td><td>98%</td><td>0.682</td><td>81.9 / 77.4</td></tr></table><p class=muted>Selective accuracy: accuracy when the assistant only answers its most confident N% of questions and defers the rest. AUROC 0.5 = confidence is noise, 1.0 = perfectly separates right from wrong.</p>
+<h2>Nugen's own evaluation (eval-compare)</h2><h3>nugen_eval_llama-3b-qa</h3><pre>{
+ &quot;golden_benchmark_id&quot;: {
+  &quot;evaluation_id&quot;: &quot;evaluation_01m8hbsxfps88ab0&quot;,
+  &quot;metrics&quot;: null,
+  &quot;raw_responses_count&quot;: 0,
+  &quot;method&quot;: &quot;eval-compare&quot;,
+  &quot;baseline_model_id&quot;: &quot;meta-llama/Llama-3.2-3B-Instruct&quot;,
+  &quot;model&quot;: {
+   &quot;metrics&quot;: {
+    &quot;binary_correctness_max&quot;: 0.0,
+    &quot;binary_correctness_min&quot;: 0.0,
+    &quot;binary_correctness_std&quot;: 0.0,
+    &quot;response_relevance_max&quot;: 0.8,
+    &quot;response_relevance_min&quot;: 0.0,
+    &quot;response_relevance_std&quot;: 0.13630129034741825,
+    &quot;binary_correctness_mean&quot;: 0.0,
+    &quot;response_relevance_mean&quot;: 0.46355140186915883,
+    &quot;binary_correctness_valid_count&quot;: 107,
+    &quot;response_relevance_valid_count&quot;: 107
+   },
+   &quot;model_id&quot;: &quot;model_01m8h7t7fww2kjhb&quot;,
+   &quot;generation_usage&quot;: {
+    &quot;failed_items&quot;: 0,
+    &quot;total_tokens&quot;: 17235,
+    &quot;prompt_tokens&quot;: 6538,
+    &quot;completion_tokens&quot;: 10697
+   },
+   &quot;raw_responses_count&quot;: 112
+  },
+  &quot;baseline&quot;: {
+   &quot;metrics&quot;: {
+    &quot;binary_correctness_max&quot;: 0.0,
+    &quot;binary_correctness_min&quot;: 0.0,
+    &quot;binary_correctness_std&quot;: 0.0,
+    &quot;response_relevance_max&quot;: 0.8,
+    &quot;response_relevance_min&quot;: 0.0,
+    &quot;response_relevance_std&quot;: 0.145074849709178,
+    &quot;binary_correctness_mean&quot;: 0.0,
+    &quot;response_relevance_mean&quot;: 0.47238095238095235,
+    &quot;binary_correctness_valid_count&quot;: 105,
+    &quot;response_relevance_valid_count&quot;: 105
+   },
+   &quot;model_id&quot;: &quot;meta-llama/Llama-3.2-3B-Instruct&quot;,
+   &quot;generation_usage&quot;: {
+    &quot;failed_items&quot;: 0,
+    &quot;total_tokens&quot;: 14717,
+    &quot;prompt_tokens&quot;: 6538,
+    &quot;completion_tokens&quot;: 8179
+   },
+   &quot;raw_responses_count&quot;: 112
+  },
+  &quot;comparison&quot;: {
+   &quot;metrics&quot;: [
+    {
+     &quot;base&quot;: 0.0,
+     &quot;metric&quot;: &quot;binary_correctness_mean&quot;,
+     &quot;evaluated&quot;: 0.0,
+     &quot;improvement_%&quot;: 0
+    },
+    {
+     &quot;base&quot;: 0.4724,
+     &quot;metric&quot;: &quot;response_relevance_mean&quot;,
+     &quot;evaluated&quot;: 0.4636,
+     &quot;improvement_%&quot;: -1.87
+    }
+   ],
+   &quot;summary&quot;: {
+    &quot;avg_improvement&quot;: -0.94,
+    &quot;max_improvement&quot;: 0,
+    &quot;min_improvement&quot;: -1.87
+   }
+  }
+ },
+ &quot;auto_benchmark_id&quot;: {
+  &quot;evaluation_id&quot;: &quot;evaluation_01m8hbsy14p81mas&quot;,
+  &quot;metrics&quot;: null,
+  &quot;raw_responses_count&quot;: 0,
+  &quot;method&quot;: &quot;eval-compare&quot;,
+  &quot;baseline_model_id&quot;: &quot;meta-llama/Llama-3.2-3B-Instruct&quot;,
+  &quot;model&quot;: null,
+  &quot;baseline&quot;: null,
+  &quot;comparison&quot;: null
+ }
+}</pre>
+<h2>Sample failures: Aligned + RAG</h2><details><summary>What does BNS Section 3(5) deal with?</summary><p><b>Answer:</b> BNS 3(5) does not exist. The relevant provisions are BNS 3, BNS 8, and BNS 442. BNS 3 is about general explanations and does not contain a section 5. BNS 8 is about the establishment of Courts of Session, and BNS 442 is about the powers of the High Court in revision. There is no BNS 3(5).</p><p class=muted>missing keyword</p></details><details><summary>Explain BNS 118(1) in one or two sentences and name the old provision it replaced.</summary><p><b>Answer:</b> BNS 118(1) provides that whoever voluntarily causes hurt or grievous hurt by dangerous means shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which may extend to twenty thousand rupees, or with both. It replaced IPC 319.</p><p class=muted>missing keyword</p></details><details><summary>What does BNS Section 309(4) deal with?</summary><p><b>Answer:</b> I am not sure about the exact text of BNS 309(4). The text of BNS 309(4) is not provided in the excerpt you gave. The excerpt only provides the text of BNS 309(1) and (2).</p><p class=muted>missing keyword</p></details>
+<div id=tip></div>
+<script>const t=document.getElementById('tip');document.querySelectorAll('[data-tip]').forEach(e=>{e.addEventListener('mousemove',v=>{t.textContent=e.dataset.tip;t.style.display='block';t.style.left=v.clientX+12+'px';t.style.top=v.clientY+12+'px'});e.addEventListener('mouseleave',()=>t.style.display='none')})</script>
+</body></html>

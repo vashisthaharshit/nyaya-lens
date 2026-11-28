@@ -1,0 +1,562 @@
+[
+ {
+  "sample_num": 1,
+  "instruction": "IPC 34 (acts done by several persons in furtherance of common intention) has been replaced. Which BNS section applies now?",
+  "response": "IPC 34 (Acts done by several persons in furtherance of common intention) is now BNS 3(5)."
+ },
+ {
+  "sample_num": 2,
+  "instruction": "What does BNS Section 3(5) deal with?",
+  "response": "IPC 34 (Acts done by several persons in furtherance of common intention) is now BNS 3(5)."
+ },
+ {
+  "sample_num": 3,
+  "instruction": "IPC 120B (punishment of criminal conspiracy) has been replaced. Which BNS section applies now?",
+  "response": "IPC 120B (Punishment of criminal conspiracy) is now BNS 61(2)."
+ },
+ {
+  "sample_num": 4,
+  "instruction": "A pre-2024 case was filed under Section 124A IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 124A (Sedition, now acts endangering sovereignty, unity and integrity of India) is now BNS 152."
+ },
+ {
+  "sample_num": 5,
+  "instruction": "What is the BNS equivalent of IPC Section 141?",
+  "response": "IPC 141 (Unlawful assembly) is now BNS 189(1)."
+ },
+ {
+  "sample_num": 6,
+  "instruction": "What does BNS Section 189(1) deal with?",
+  "response": "IPC 141 (Unlawful assembly) is now BNS 189(1)."
+ },
+ {
+  "sample_num": 7,
+  "instruction": "A pre-2024 case was filed under Section 143 IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 143 (Punishment for being a member of an unlawful assembly) is now BNS 189(2)."
+ },
+ {
+  "sample_num": 8,
+  "instruction": "What is the BNS equivalent of IPC Section 147?",
+  "response": "IPC 147 (Punishment for rioting) is now BNS 191(2)."
+ },
+ {
+  "sample_num": 9,
+  "instruction": "IPC 148 (rioting armed with a deadly weapon) has been replaced. Which BNS section applies now?",
+  "response": "IPC 148 (Rioting armed with a deadly weapon) is now BNS 191(3)."
+ },
+ {
+  "sample_num": 10,
+  "instruction": "What does BNS Section 191(3) deal with?",
+  "response": "IPC 148 (Rioting armed with a deadly weapon) is now BNS 191(3)."
+ },
+ {
+  "sample_num": 11,
+  "instruction": "A pre-2024 case was filed under Section 149 IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 149 (Every member of unlawful assembly guilty of offence committed in prosecution of common object) is now BNS 190."
+ },
+ {
+  "sample_num": 12,
+  "instruction": "What is the BNS equivalent of IPC Section 153A?",
+  "response": "IPC 153A (Promoting enmity between different groups) is now BNS 196."
+ },
+ {
+  "sample_num": 13,
+  "instruction": "What is the BNS equivalent of IPC Section 295A?",
+  "response": "IPC 295A (Deliberate and malicious acts intended to outrage religious feelings) is now BNS 299."
+ },
+ {
+  "sample_num": 14,
+  "instruction": "What does BNS Section 299 deal with?",
+  "response": "IPC 295A (Deliberate and malicious acts intended to outrage religious feelings) is now BNS 299."
+ },
+ {
+  "sample_num": 15,
+  "instruction": "IPC 298 (uttering words with deliberate intent to wound religious feelings) has been replaced. Which BNS section applies now?",
+  "response": "IPC 298 (Uttering words with deliberate intent to wound religious feelings) is now BNS 302."
+ },
+ {
+  "sample_num": 16,
+  "instruction": "IPC 299 (culpable homicide) has been replaced. Which BNS section applies now?",
+  "response": "IPC 299 (Culpable homicide) is now BNS 100."
+ },
+ {
+  "sample_num": 17,
+  "instruction": "What is the BNS equivalent of IPC Section 300?",
+  "response": "IPC 300 (Murder) is now BNS 101."
+ },
+ {
+  "sample_num": 18,
+  "instruction": "What does BNS Section 101 deal with?",
+  "response": "IPC 300 (Murder) is now BNS 101."
+ },
+ {
+  "sample_num": 19,
+  "instruction": "What is the BNS equivalent of IPC Section 302?",
+  "response": "IPC 302 (Punishment for murder) is now BNS 103(1)."
+ },
+ {
+  "sample_num": 20,
+  "instruction": "A pre-2024 case was filed under Section 304 IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 304 (Punishment for culpable homicide not amounting to murder) is now BNS 105."
+ },
+ {
+  "sample_num": 21,
+  "instruction": "IPC 304A (causing death by negligence) has been replaced. Which BNS section applies now?",
+  "response": "IPC 304A (Causing death by negligence) is now BNS 106(1)."
+ },
+ {
+  "sample_num": 22,
+  "instruction": "What does BNS Section 106(1) deal with?",
+  "response": "IPC 304A (Causing death by negligence) is now BNS 106(1)."
+ },
+ {
+  "sample_num": 23,
+  "instruction": "A pre-2024 case was filed under Section 304B IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 304B (Dowry death) is now BNS 80."
+ },
+ {
+  "sample_num": 24,
+  "instruction": "What is the BNS equivalent of IPC Section 306?",
+  "response": "IPC 306 (Abetment of suicide) is now BNS 108."
+ },
+ {
+  "sample_num": 25,
+  "instruction": "What is the BNS equivalent of IPC Section 307?",
+  "response": "IPC 307 (Attempt to murder) is now BNS 109."
+ },
+ {
+  "sample_num": 26,
+  "instruction": "What does BNS Section 109 deal with?",
+  "response": "IPC 307 (Attempt to murder) is now BNS 109."
+ },
+ {
+  "sample_num": 27,
+  "instruction": "What happened to IPC Section 309 (Attempt to commit suicide) under the Bharatiya Nyaya Sanhita, 2023?",
+  "response": "IPC 309 was omitted; Attempt to commit suicide (not carried over as a general offence)."
+ },
+ {
+  "sample_num": 28,
+  "instruction": "A pre-2024 case was filed under Section 323 IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 323 (Punishment for voluntarily causing hurt) is now BNS 115(2)."
+ },
+ {
+  "sample_num": 29,
+  "instruction": "A pre-2024 case was filed under Section 324 IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 324 (Voluntarily causing hurt by dangerous weapons or means) is now BNS 118(1)."
+ },
+ {
+  "sample_num": 30,
+  "instruction": "Explain BNS 118(1) in one or two sentences and name the old provision it replaced.",
+  "response": "IPC 324 (Voluntarily causing hurt by dangerous weapons or means) is now BNS 118(1)."
+ },
+ {
+  "sample_num": 31,
+  "instruction": "What is the BNS equivalent of IPC Section 325?",
+  "response": "IPC 325 (Punishment for voluntarily causing grievous hurt) is now BNS 117(2)."
+ },
+ {
+  "sample_num": 32,
+  "instruction": "What is the BNS equivalent of IPC Section 326?",
+  "response": "IPC 326 (Voluntarily causing grievous hurt by dangerous weapons or means) is now BNS 118(2)."
+ },
+ {
+  "sample_num": 33,
+  "instruction": "What is the BNS equivalent of IPC Section 354?",
+  "response": "IPC 354 (Assault or criminal force to woman with intent to outrage her modesty) is now BNS 74."
+ },
+ {
+  "sample_num": 34,
+  "instruction": "What does BNS Section 74 deal with?",
+  "response": "IPC 354 (Assault or criminal force to woman with intent to outrage her modesty) is now BNS 74."
+ },
+ {
+  "sample_num": 35,
+  "instruction": "IPC 354A (sexual harassment) has been replaced. Which BNS section applies now?",
+  "response": "IPC 354A (Sexual harassment) is now BNS 75."
+ },
+ {
+  "sample_num": 36,
+  "instruction": "IPC 354D (stalking) has been replaced. Which BNS section applies now?",
+  "response": "IPC 354D (Stalking) is now BNS 78."
+ },
+ {
+  "sample_num": 37,
+  "instruction": "What is the BNS equivalent of IPC Section 363?",
+  "response": "IPC 363 (Punishment for kidnapping) is now BNS 137(2)."
+ },
+ {
+  "sample_num": 38,
+  "instruction": "What does BNS Section 137(2) deal with?",
+  "response": "IPC 363 (Punishment for kidnapping) is now BNS 137(2)."
+ },
+ {
+  "sample_num": 39,
+  "instruction": "A pre-2024 case was filed under Section 376 IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 376 (Punishment for rape) is now BNS 64."
+ },
+ {
+  "sample_num": 40,
+  "instruction": "What happened to IPC Section 377 (Unnatural offences) under the Bharatiya Nyaya Sanhita, 2023?",
+  "response": "IPC 377 was omitted; Unnatural offences (omitted from BNS)."
+ },
+ {
+  "sample_num": 41,
+  "instruction": "IPC 379 (punishment for theft) has been replaced. Which BNS section applies now?",
+  "response": "IPC 379 (Punishment for theft) is now BNS 303(2)."
+ },
+ {
+  "sample_num": 42,
+  "instruction": "What does BNS Section 303(2) deal with?",
+  "response": "IPC 379 (Punishment for theft) is now BNS 303(2)."
+ },
+ {
+  "sample_num": 43,
+  "instruction": "What is the BNS equivalent of IPC Section 380?",
+  "response": "IPC 380 (Theft in a dwelling house) is now BNS 305."
+ },
+ {
+  "sample_num": 44,
+  "instruction": "A pre-2024 case was filed under Section 384 IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 384 (Punishment for extortion) is now BNS 308(2)."
+ },
+ {
+  "sample_num": 45,
+  "instruction": "A pre-2024 case was filed under Section 392 IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 392 (Punishment for robbery) is now BNS 309(4)."
+ },
+ {
+  "sample_num": 46,
+  "instruction": "What does BNS Section 309(4) deal with?",
+  "response": "IPC 392 (Punishment for robbery) is now BNS 309(4)."
+ },
+ {
+  "sample_num": 47,
+  "instruction": "IPC 395 (punishment for dacoity) has been replaced. Which BNS section applies now?",
+  "response": "IPC 395 (Punishment for dacoity) is now BNS 310(2)."
+ },
+ {
+  "sample_num": 48,
+  "instruction": "What is the BNS equivalent of IPC Section 406?",
+  "response": "IPC 406 (Punishment for criminal breach of trust) is now BNS 316(2)."
+ },
+ {
+  "sample_num": 49,
+  "instruction": "A pre-2024 case was filed under Section 411 IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 411 (Dishonestly receiving stolen property) is now BNS 317(2)."
+ },
+ {
+  "sample_num": 50,
+  "instruction": "What does BNS Section 317(2) deal with?",
+  "response": "IPC 411 (Dishonestly receiving stolen property) is now BNS 317(2)."
+ },
+ {
+  "sample_num": 51,
+  "instruction": "A pre-2024 case was filed under Section 415 IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 415 (Cheating) is now BNS 318(1)."
+ },
+ {
+  "sample_num": 52,
+  "instruction": "What is the BNS equivalent of IPC Section 420?",
+  "response": "IPC 420 (Cheating and dishonestly inducing delivery of property) is now BNS 318(4)."
+ },
+ {
+  "sample_num": 53,
+  "instruction": "A pre-2024 case was filed under Section 468 IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 468 (Forgery for purpose of cheating) is now BNS 336(3)."
+ },
+ {
+  "sample_num": 54,
+  "instruction": "What does BNS Section 336(3) deal with?",
+  "response": "IPC 468 (Forgery for purpose of cheating) is now BNS 336(3)."
+ },
+ {
+  "sample_num": 55,
+  "instruction": "IPC 471 (using as genuine a forged document or electronic record) has been replaced. Which BNS section applies now?",
+  "response": "IPC 471 (Using as genuine a forged document or electronic record) is now BNS 340(2)."
+ },
+ {
+  "sample_num": 56,
+  "instruction": "What happened to IPC Section 497 (Adultery) under the Bharatiya Nyaya Sanhita, 2023?",
+  "response": "IPC 497 was omitted; Adultery (omitted from BNS)."
+ },
+ {
+  "sample_num": 57,
+  "instruction": "A pre-2024 case was filed under Section 498A IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 498A (Cruelty by husband or relative of husband) is now BNS 85."
+ },
+ {
+  "sample_num": 58,
+  "instruction": "Explain BNS 85 in one or two sentences and name the old provision it replaced.",
+  "response": "IPC 498A (Cruelty by husband or relative of husband) is now BNS 85."
+ },
+ {
+  "sample_num": 59,
+  "instruction": "IPC 499 (defamation) has been replaced. Which BNS section applies now?",
+  "response": "IPC 499 (Defamation) is now BNS 356(1)."
+ },
+ {
+  "sample_num": 60,
+  "instruction": "IPC 500 (punishment for defamation) has been replaced. Which BNS section applies now?",
+  "response": "IPC 500 (Punishment for defamation) is now BNS 356(2)."
+ },
+ {
+  "sample_num": 61,
+  "instruction": "A pre-2024 case was filed under Section 506 IPC. Under which section of the Bharatiya Nyaya Sanhita, 2023 would it be filed today?",
+  "response": "IPC 506 (Punishment for criminal intimidation) is now BNS 351(2)."
+ },
+ {
+  "sample_num": 62,
+  "instruction": "Explain BNS 351(2) in one or two sentences and name the old provision it replaced.",
+  "response": "IPC 506 (Punishment for criminal intimidation) is now BNS 351(2)."
+ },
+ {
+  "sample_num": 63,
+  "instruction": "IPC 509 (word, gesture or act intended to insult modesty of a woman) has been replaced. Which BNS section applies now?",
+  "response": "IPC 509 (Word, gesture or act intended to insult modesty of a woman) is now BNS 79."
+ },
+ {
+  "sample_num": 64,
+  "instruction": "IPC 511 (punishment for attempting to commit offences) has been replaced. Which BNS section applies now?",
+  "response": "IPC 511 (Punishment for attempting to commit offences) is now BNS 62."
+ },
+ {
+  "sample_num": 65,
+  "instruction": "Which section of the Bharatiya Nyaya Sanhita, 2023 deals with sexual intercourse by employing deceitful means such as a false promise to marry?",
+  "response": "BNS 69: Sexual intercourse by employing deceitful means such as a false promise to marry. No old-code equivalent."
+ },
+ {
+  "sample_num": 66,
+  "instruction": "Which section of the Bharatiya Nyaya Sanhita, 2023 deals with murder by a group of five or more persons on grounds of race caste community or similar grounds (mob lynching)?",
+  "response": "BNS 103(2): Murder by a group of five or more persons on grounds of race caste community or similar grounds (mob lynching). No old-code equivalent."
+ },
+ {
+  "sample_num": 67,
+  "instruction": "Which section of the Bharatiya Nyaya Sanhita, 2023 deals with organised crime?",
+  "response": "BNS 111: Organised crime. No old-code equivalent."
+ },
+ {
+  "sample_num": 68,
+  "instruction": "Which section of the Bharatiya Nyaya Sanhita, 2023 deals with petty organised crime?",
+  "response": "BNS 112: Petty organised crime. No old-code equivalent."
+ },
+ {
+  "sample_num": 69,
+  "instruction": "Which section of the Bharatiya Nyaya Sanhita, 2023 deals with terrorist act?",
+  "response": "BNS 113: Terrorist act. No old-code equivalent."
+ },
+ {
+  "sample_num": 70,
+  "instruction": "Which section of the Bharatiya Nyaya Sanhita, 2023 deals with snatching?",
+  "response": "BNS 304: Snatching. No old-code equivalent."
+ },
+ {
+  "sample_num": 71,
+  "instruction": "What is the BNSS equivalent of CrPC Section 41?",
+  "response": "CrPC 41 (When police may arrest without warrant) is now BNSS 35."
+ },
+ {
+  "sample_num": 72,
+  "instruction": "What does BNSS Section 35 deal with?",
+  "response": "CrPC 41 (When police may arrest without warrant) is now BNSS 35."
+ },
+ {
+  "sample_num": 73,
+  "instruction": "A pre-2024 case was filed under Section 125 CrPC. Under which section of the Bharatiya Nagarik Suraksha Sanhita, 2023 would it be filed today?",
+  "response": "CrPC 125 (Order for maintenance of wives children and parents) is now BNSS 144."
+ },
+ {
+  "sample_num": 74,
+  "instruction": "What is the BNSS equivalent of CrPC Section 144?",
+  "response": "CrPC 144 (Power to issue order in urgent cases of nuisance or apprehended danger) is now BNSS 163."
+ },
+ {
+  "sample_num": 75,
+  "instruction": "What is the BNSS equivalent of CrPC Section 154?",
+  "response": "CrPC 154 (Information in cognizable cases (FIR)) is now BNSS 173."
+ },
+ {
+  "sample_num": 76,
+  "instruction": "Explain BNSS 173 in one or two sentences and name the old provision it replaced.",
+  "response": "CrPC 154 (Information in cognizable cases (FIR)) is now BNSS 173."
+ },
+ {
+  "sample_num": 77,
+  "instruction": "A pre-2024 case was filed under Section 156(3) CrPC. Under which section of the Bharatiya Nagarik Suraksha Sanhita, 2023 would it be filed today?",
+  "response": "CrPC 156(3) (Magistrate may order investigation) is now BNSS 175(3)."
+ },
+ {
+  "sample_num": 78,
+  "instruction": "CrPC 161 (examination of witnesses by police) has been replaced. Which BNSS section applies now?",
+  "response": "CrPC 161 (Examination of witnesses by police) is now BNSS 180."
+ },
+ {
+  "sample_num": 79,
+  "instruction": "CrPC 164 (recording of confessions and statements) has been replaced. Which BNSS section applies now?",
+  "response": "CrPC 164 (Recording of confessions and statements) is now BNSS 183."
+ },
+ {
+  "sample_num": 80,
+  "instruction": "Explain BNSS 183 in one or two sentences and name the old provision it replaced.",
+  "response": "CrPC 164 (Recording of confessions and statements) is now BNSS 183."
+ },
+ {
+  "sample_num": 81,
+  "instruction": "CrPC 167 (procedure when investigation cannot be completed in twenty-four hours (remand)) has been replaced. Which BNSS section applies now?",
+  "response": "CrPC 167 (Procedure when investigation cannot be completed in twenty-four hours (remand)) is now BNSS 187."
+ },
+ {
+  "sample_num": 82,
+  "instruction": "A pre-2024 case was filed under Section 173 CrPC. Under which section of the Bharatiya Nagarik Suraksha Sanhita, 2023 would it be filed today?",
+  "response": "CrPC 173 (Report of police officer on completion of investigation (charge-sheet)) is now BNSS 193."
+ },
+ {
+  "sample_num": 83,
+  "instruction": "What is the BNSS equivalent of CrPC Section 227?",
+  "response": "CrPC 227 (Discharge) is now BNSS 250."
+ },
+ {
+  "sample_num": 84,
+  "instruction": "What does BNSS Section 250 deal with?",
+  "response": "CrPC 227 (Discharge) is now BNSS 250."
+ },
+ {
+  "sample_num": 85,
+  "instruction": "A pre-2024 case was filed under Section 437 CrPC. Under which section of the Bharatiya Nagarik Suraksha Sanhita, 2023 would it be filed today?",
+  "response": "CrPC 437 (When bail may be taken in case of non-bailable offence) is now BNSS 480."
+ },
+ {
+  "sample_num": 86,
+  "instruction": "CrPC 438 (direction for grant of bail to person apprehending arrest (anticipatory bail)) has been replaced. Which BNSS section applies now?",
+  "response": "CrPC 438 (Direction for grant of bail to person apprehending arrest (anticipatory bail)) is now BNSS 482."
+ },
+ {
+  "sample_num": 87,
+  "instruction": "What is the BNSS equivalent of CrPC Section 439?",
+  "response": "CrPC 439 (Special powers of High Court or Court of Session regarding bail) is now BNSS 483."
+ },
+ {
+  "sample_num": 88,
+  "instruction": "Explain BNSS 483 in one or two sentences and name the old provision it replaced.",
+  "response": "CrPC 439 (Special powers of High Court or Court of Session regarding bail) is now BNSS 483."
+ },
+ {
+  "sample_num": 89,
+  "instruction": "What is the BNSS equivalent of CrPC Section 482?",
+  "response": "CrPC 482 (Saving of inherent powers of High Court) is now BNSS 528."
+ },
+ {
+  "sample_num": 90,
+  "instruction": "IEA 32 (statements by persons who cannot be called as witnesses (dying declaration)) has been replaced. Which BSA section applies now?",
+  "response": "IEA 32 (Statements by persons who cannot be called as witnesses (dying declaration)) is now BSA 26."
+ },
+ {
+  "sample_num": 91,
+  "instruction": "IEA 45 (opinions of experts) has been replaced. Which BSA section applies now?",
+  "response": "IEA 45 (Opinions of experts) is now BSA 39."
+ },
+ {
+  "sample_num": 92,
+  "instruction": "What does BSA Section 39 deal with?",
+  "response": "IEA 45 (Opinions of experts) is now BSA 39."
+ },
+ {
+  "sample_num": 93,
+  "instruction": "A pre-2024 case was filed under Section 65B IEA. Under which section of the Bharatiya Sakshya Adhiniyam, 2023 would it be filed today?",
+  "response": "IEA 65B (Admissibility of electronic records) is now BSA 63."
+ },
+ {
+  "sample_num": 94,
+  "instruction": "A man on a bike snatched a woman's gold chain on the street and sped away. Which BNS section specifically covers this?",
+  "response": "BNS 304 (snatching) is a new specific offence in the BNS."
+ },
+ {
+  "sample_num": 95,
+  "instruction": "Five or more people beat a man to death because of his caste. Which BNS provision applies?",
+  "response": "BNS 103(2): murder by a group of five or more on grounds such as race, caste or community."
+ },
+ {
+  "sample_num": 96,
+  "instruction": "A man had a sexual relationship with a woman after falsely promising to marry her, with no intention of doing so. Which BNS section addresses this?",
+  "response": "BNS 69: sexual intercourse by employing deceitful means, including a false promise to marry."
+ },
+ {
+  "sample_num": 97,
+  "instruction": "Someone tricked an elderly person into transferring Rs 5 lakh by pretending to be a bank official. Which BNS section is the main cheating provision?",
+  "response": "Cheating and dishonestly inducing delivery of property: BNS 318(4) (formerly IPC 420)."
+ },
+ {
+  "sample_num": 98,
+  "instruction": "A woman is repeatedly harassed by her husband and in-laws for more dowry. Which BNS section covers cruelty by the husband or his relatives?",
+  "response": "BNS 85 (formerly IPC 498A); cruelty is defined in BNS 86."
+ },
+ {
+  "sample_num": 99,
+  "instruction": "A newly married woman died of burns within two years of marriage after dowry harassment. Which BNS section applies?",
+  "response": "BNS 80: dowry death (formerly IPC 304B)."
+ },
+ {
+  "sample_num": 100,
+  "instruction": "A driver's rash driving killed a pedestrian; there was no intention to kill. Which BNS section covers causing death by negligence?",
+  "response": "BNS 106(1): causing death by negligence (formerly IPC 304A)."
+ },
+ {
+  "sample_num": 101,
+  "instruction": "Someone broke into a house at night and stole a laptop. Which BNS section covers theft in a dwelling house?",
+  "response": "BNS 305: theft in a dwelling house (formerly IPC 380)."
+ },
+ {
+  "sample_num": 102,
+  "instruction": "A person fears he will be arrested in a non-bailable case and wants to approach the Sessions Court in advance. Under which BNSS section should he apply?",
+  "response": "BNSS 482: anticipatory bail (formerly CrPC 438)."
+ },
+ {
+  "sample_num": 103,
+  "instruction": "The police refuse to register a complaint about a cognizable offence. Under which BNSS section is an FIR registered?",
+  "response": "BNSS 173: information in cognizable cases (formerly CrPC 154)."
+ },
+ {
+  "sample_num": 104,
+  "instruction": "A party wants to quash a frivolous criminal case in the High Court using its inherent powers. Which BNSS section is invoked now?",
+  "response": "BNSS 528: inherent powers of the High Court (formerly CrPC 482)."
+ },
+ {
+  "sample_num": 105,
+  "instruction": "WhatsApp chats are to be produced as evidence in court. Which BSA section governs the admissibility of electronic records?",
+  "response": "BSA 63 (formerly Evidence Act 65B)."
+ },
+ {
+  "sample_num": 106,
+  "instruction": "A wife wants to claim monthly maintenance from her husband. Which BNSS section provides for this?",
+  "response": "BNSS 144 (formerly CrPC 125)."
+ },
+ {
+  "sample_num": 107,
+  "instruction": "A gang runs a continuing extortion and contract-killing racket. Which BNS section covers organised crime?",
+  "response": "BNS 111: organised crime (new in BNS)."
+ },
+ {
+  "sample_num": 108,
+  "instruction": "Someone repeatedly follows a woman and monitors her online activity despite clear disinterest. Which BNS section covers stalking?",
+  "response": "BNS 78: stalking (formerly IPC 354D)."
+ },
+ {
+  "sample_num": 109,
+  "instruction": "Is BNS Section 302 the provision for murder?",
+  "response": "No. Murder is punished under BNS 103. BNS 302 deals with uttering words with deliberate intent to wound religious feelings (formerly IPC 298)."
+ },
+ {
+  "sample_num": 110,
+  "instruction": "Is cheating still punished under Section 420 of the new criminal code?",
+  "response": "No. Under the BNS, cheating is BNS 318; the aggravated form formerly in IPC 420 is BNS 318(4)."
+ },
+ {
+  "sample_num": 111,
+  "instruction": "Can a person still be charged with sedition under Section 124A after July 2024?",
+  "response": "IPC 124A is gone; the BNS instead has BNS 152 on acts endangering sovereignty, unity and integrity of India."
+ },
+ {
+  "sample_num": 112,
+  "instruction": "Is anticipatory bail still sought under Section 438 CrPC?",
+  "response": "No. Anticipatory bail is now under BNSS 482."
+ }
+]

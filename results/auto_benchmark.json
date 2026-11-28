@@ -1,0 +1,135 @@
+{
+ "benchmark_id": "benchmark_01m8h633a4vaxs6y",
+ "document_ids": [
+  "document_01m8h5ydjcg0k07g"
+ ],
+ "samples": [
+  {
+   "sample_num": 1,
+   "instruction": "According to the text, what does it say about IPC Section 309 (Attempt to commit suicide) being carried over as a general offence?",
+   "response": "It is not carried over as a general offence.",
+   "image_url": null
+  },
+  {
+   "sample_num": 2,
+   "instruction": "Identify the BNS section number that corresponds to IPC Section 325 (Punishment for voluntarily causing grievous hurt).",
+   "response": "BNS Section 117(2).",
+   "image_url": null
+  },
+  {
+   "sample_num": 3,
+   "instruction": "What is the BNS equivalent of IPC 354A, including the title given in the text?",
+   "response": "BNS 75 (Sexual harassment).",
+   "image_url": null
+  },
+  {
+   "sample_num": 4,
+   "instruction": "According to the text, does BNS Section 113 have a direct equivalent in the old code?",
+   "response": "No; it is stated to have no direct equivalent in the old code.",
+   "image_url": null
+  },
+  {
+   "sample_num": 5,
+   "instruction": "What does BNS Section 304 (Bharatiya Nyaya Sanhita, 2023) deal with, according to the text?",
+   "response": "Snatching.",
+   "image_url": null
+  },
+  {
+   "sample_num": 6,
+   "instruction": "What is the BNS equivalent of IPC 406, including the title given in the text?",
+   "response": "BNS 316(2) (Punishment for criminal breach of trust).",
+   "image_url": null
+  },
+  {
+   "sample_num": 7,
+   "instruction": "What is the name of the act referenced for IEA in the text?",
+   "response": "Indian Evidence Act, 1872.",
+   "image_url": null
+  },
+  {
+   "sample_num": 8,
+   "instruction": "Identify the BNS section number that corresponds to IPC Section 395 (Punishment for dacoity).",
+   "response": "BNS Section 310(2).",
+   "image_url": null
+  },
+  {
+   "sample_num": 9,
+   "instruction": "According to the text, what is the title/description given for BNSS Section 183?",
+   "response": "Recording of confessions and statements.",
+   "image_url": null
+  },
+  {
+   "sample_num": 10,
+   "instruction": "In the text, what does the parenthetical after BSA 26 specify?",
+   "response": "Statements by persons who cannot be called as witnesses (dying declaration).",
+   "image_url": null
+  },
+  {
+   "sample_num": 11,
+   "instruction": "What is the BNS equivalent of IPC 415, including the title given in the text?",
+   "response": "BNS 318(1) (Cheating).",
+   "image_url": null
+  },
+  {
+   "sample_num": 12,
+   "instruction": "What is the exact phrase used in the text for BSA 26\u2019s parenthetical description?",
+   "response": "Statements by persons who cannot be called as witnesses (dying declaration).",
+   "image_url": null
+  },
+  {
+   "sample_num": 13,
+   "instruction": "According to the text, what is the BNS equivalent of IPC Section 304B (Dowry death)?",
+   "response": "BNS Section 80 (Dowry death).",
+   "image_url": null
+  },
+  {
+   "sample_num": 14,
+   "instruction": "According to the text, what is the title/description given for BNSS Section 35?",
+   "response": "When police may arrest without warrant.",
+   "image_url": null
+  },
+  {
+   "sample_num": 15,
+   "instruction": "According to the text, what is the BSA section corresponding to IEA Section 65B?",
+   "response": "BSA Section 63.",
+   "image_url": null
+  },
+  {
+   "sample_num": 16,
+   "instruction": "Identify the BNS section number that corresponds to IPC Section 406 (Punishment for criminal breach of trust).",
+   "response": "BNS Section 316(2).",
+   "image_url": null
+  },
+  {
+   "sample_num": 17,
+   "instruction": "What does the text say about citing old section numbers as if they were new ones?",
+   "response": "Section numbers changed, so an old section number must never be cited as if it were a new one.",
+   "image_url": null
+  },
+  {
+   "sample_num": 18,
+   "instruction": "What is the BNS equivalent of IPC 471, including the title given in the text?",
+   "response": "BNS 340(2) (Using as genuine a forged document or electronic record).",
+   "image_url": null
+  },
+  {
+   "sample_num": 19,
+   "instruction": "What is the BNS equivalent of IPC 325, including the title given in the text?",
+   "response": "BNS 117(2) (Punishment for voluntarily causing grievous hurt).",
+   "image_url": null
+  },
+  {
+   "sample_num": 20,
+   "instruction": "In the text, which IPC section corresponds to BNS Section 191(3)?",
+   "response": "IPC Section 148.",
+   "image_url": null
+  }
+ ],
+ "metadata": {
+  "type": "microservice_generated",
+  "name": null,
+  "description": null,
+  "original_filename": "generated_benchmark_01m8h633a4vaxs6y.json"
+ },
+ "error": null
+}

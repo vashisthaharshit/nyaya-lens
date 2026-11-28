@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+state.json
+data/raw/
+data/corpus/
+data/sections.jsonl
+data/embeddings.npz
+results/api_log.jsonl
+results/raw_*.jsonl
